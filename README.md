@@ -1,4 +1,4 @@
-# How well do LLM personas understand someone who is upset?
+# Labels or Understanding? How Situation, Persona and Model Shape LLM Responses to Emotional Disclosures
 
 Sara Hanspal and Pahul Singh
 
