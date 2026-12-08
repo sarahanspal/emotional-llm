@@ -1,0 +1,11 @@
+numpy
+pandas
+matplotlib
+statsmodels
+scikit-learn
+sentence-transformers
+openai
+datasets
+transformers
+torch
+vllm; sys_platform == "linux"

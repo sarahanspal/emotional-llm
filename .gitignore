@@ -1,0 +1,41 @@
+#keys
+.env
+.env.*
+*.key
+*.pem
+
+#raw wildchat messages, never publish these
+data/private/
+seeds_*.json
+seeds_*.jsonl
+seeds_review.txt
+
+#individual human coding
+coded_*.csv
+
+#logs and server files
+logs/
+*.log
+*.out
+client_url.txt
+
+#caches
+__pycache__/
+*.pyc
+.cache/
+hf_cache/
+.ipynb_checkpoints/
+.DS_Store
+
+#model weights
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.gguf
+
+#local reruns and editor settings
+rerun/
+mock_work/
+.claude/
+.vscode/
